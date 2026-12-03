@@ -1,0 +1,70 @@
+{
+  "assembly.py": {
+    "sha256": "f3d4ccb501189a72dda525822b3c528c767c1407e98f683d2ca6bf23b771d810",
+    "source": "kernels/assembly.py"
+  },
+  "fusion.py": {
+    "sha256": "49cf63b2976f768f799829776d42b66a569f7bd959668dc3a82eaee509ee60fa",
+    "source": "kernels/fusion.py"
+  },
+  "h1.py": {
+    "sha256": "8185cb1a42beca7001c1748036f093b63c17d2fb579769042f06529f3fb24403",
+    "source": "kernels/h1.py"
+  },
+  "habitat.py": {
+    "sha256": "a8f1739987b21843ba3671feb6788a553af16abf147a396f005776f4179ca9bb",
+    "source": "kernels/habitat.py"
+  },
+  "hybrid.py": {
+    "sha256": "c5e4fe055a5d2ca4dcab6e297cd3765fe089d1b5ed6f052383f88af5f1c05692",
+    "source": "kernels/hybrid.py"
+  },
+  "joint.py": {
+    "sha256": "e8c9d63cadd2d4d6a90af1c7cca1743808718674891d962e3b01bdd38a2fe2bf",
+    "source": "kernels/joint.py"
+  },
+  "kraken_report.py": {
+    "sha256": "88a75f83b2d910526638f71c098b34e398da020cb488555e27840a5c4688ff58",
+    "source": "kernels/kraken_report.py"
+  },
+  "native.py": {
+    "sha256": "1a14577536d2556af4e724e8c2c7701c9025b16fb9ab9c9894a1c48b2c417ca8",
+    "source": "kernels/native.py"
+  },
+  "native_h1.py": {
+    "sha256": "f77b577e3efa225c007ff6f3e5f7ebbdf572074b5bce9762e10d0a4bed439956",
+    "source": "kernels/native_h1.py"
+  },
+  "predict_profile.py": {
+    "sha256": "323e35717900833c08e7cb95ed01bd47505c11a23ca62f87095f12911f9490e8",
+    "source": "kernels/predict_profile.py"
+  },
+  "prediction_helpers.py": {
+    "sha256": "6945a6fd55c9c28a64f24af64a95ff1c3949c15b0937be1d2b638b2ada8b16f2",
+    "source": "kernels/prediction_helpers.py"
+  },
+  "profiles.py": {
+    "sha256": "5a611310cb51dba53d0ad5876e8f7992bd67d756a9a0e9f8662ddd41208481ac",
+    "source": "kernels/profiles.py"
+  },
+  "pruning.py": {
+    "sha256": "da4a208150dca86d660f069e0d17a873c34b29f23979a4e4c1c294c4bbaec28e",
+    "source": "kernels/pruning.py"
+  },
+  "short_inputs.py": {
+    "sha256": "9906aee6d25c92cbef1fcc2a0a4ba677eea3c2356255d4ba33fc1f87b6d22e2d",
+    "source": "kernels/short_inputs.py"
+  },
+  "strong.py": {
+    "sha256": "e1f59ac176e9e5642179c6bf5ac1efebf7b2adcb628b565720718db86099cbd3",
+    "source": "kernels/strong.py"
+  },
+  "taxonomy_mapping.py": {
+    "sha256": "4d58dcc2947d55d3aa633d915a23e705feab6c38bd3b72dc2c8b0eb967f0c947",
+    "source": "kernels/taxonomy_mapping.py"
+  },
+  "v2.py": {
+    "sha256": "3c79e035855b577aa34c04a9466eef9b745cbebe496d440d97bcab5077798c64",
+    "source": "kernels/v2.py"
+  }
+}

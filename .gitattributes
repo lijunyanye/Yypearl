@@ -1,0 +1,5 @@
+* -text
+*.zip binary
+*.gz binary
+tools/sylph binary
+tools/minimap2 binary

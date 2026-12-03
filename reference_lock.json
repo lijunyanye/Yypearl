@@ -1,0 +1,30 @@
+{
+  "r226_archive": "3911e9161ee69df38c73e11ec9cd84d05818aea1bc1a2ce424a65e3d77433f32",
+  "sha256": {
+    "cami_20260701_assembly_summary.txt": "47fc377f2764e430595be5ff4c9569d3754b75c627162613b3662213648ad267",
+    "fungi-refseq-2025-10-11-c200-dbv1.syldb": "b3d7b57da17e3f78b325cbce8266693821e6bb244039220ffb760fda46c17802",
+    "gtdb-r226-c1000-dbv1.syldb": "8ff86af3b3bd8559b4b00b8da3a4081a9224d7d81b90e063aaa764c17ecc57a2",
+    "gtdb-r226-c200-dbv1.syldb": "759071a5935c043cc16faf5e6809a2ba281fc3e7d50c12c1f415a7d06b268a65",
+    "gtdb_r226_lineages.tsv.gz": "dbd03b3b78bb6c63d4e1770c6e1fe281c3c3cdf42572ceadaa11306c05a94adb",
+    "gtdb_r226_to_ncbi_20260701.tsv": "184cee28a142a5f4256c29236de71732003c7ee88c96eb11e65a13a0375c14c8",
+    "human_c200.syldb": "df29aa3f78d9243eb7a11028cdf3bc8b88f505d8f61683f36e3a85c384e79db9",
+    "july/delnodes.dmp": "913e7287f188e0c9e03a4420d197ecec1bd6e1142964f4b27539df378f33be59",
+    "july/merged.dmp": "6d329bc69b2bcc4e09d8f64926c06990668187a208eb93470b9b37b1f1f930b7",
+    "july/names.dmp": "f1f823a8326d30fea983542746a186529041d4da383df63c2a658863884a5e61",
+    "july/nodes.dmp": "2b16163f3b042b7e2ab8da71ca140bd261f1a0f43a32413f7e85fec7ad8a4f60",
+    "r226_cluster_july_species.tsv": "73ca86ed7c06042a8abe90dd19c2ba0fd73c287ffa70a00e0f896bcb9b3cc7c0",
+    "s16/database150mers.kmer_distrib": "430bcc37cce0a20ce157495b31b752133ce2469d386afbf97750245116fcbd20",
+    "s16/hash.k2d": "ada718dcb95b6909e815112f73cd86425e58ffb6977431209ed96d5a817f5e70",
+    "s16/names.dmp": "90a1667d49a7e177eb7e6a794e8a843975f809f7acd89eb3d1a8d9c0667506e9",
+    "s16/nodes.dmp": "e90ca7368966e8c9a073eea5c158392650289bdd4eca3a1ef4b19ed5bfc9e909",
+    "s16/opts.k2d": "c72a586bf22fad4de994ed59da8f68f1d1a7712db9126d470ea413cc1fd4ac7e",
+    "s16/taxo.k2d": "65f9dd8c9a859dc613db5444160e989d275b386475486a013c6ca7f4dd09bc2e",
+    "short_ncbi_july/candidate_lengths.tsv": "42e6f05964c230fc098a472244330a80c73c5ba0141afd975a7a0e0277e4cfe2",
+    "short_ncbi_july/fungal_triggers.tsv": "e2da90e0753effc521a351ecf436888c22d8facaf06c4a38e1a9bfbd1eecf80e",
+    "short_ncbi_july/species_genome_size.txt.gz": "af374efe57972808b01dac963cff80734fe18e84909c2e17d4708d1aa596c321",
+    "short_ncbi_july/viral_assembly_summary.txt": "2a2019a462cd3a45d8157781d2e1e84986919884c8a2d2a5a92e6c6d428c81a8",
+    "ssr1_choices.tsv": "7c123322ef83df9fc8a711f33bf909e9fd2a270a1416c33550cbd40cc1c5ef51",
+    "trigger_lookup/fungal_triggers.tsv": "8f09e7dfc9366c728da39022cac6d87fa8e1ec179f9007c6c4acc99a89f6f6d3",
+    "viral.syldb": "ab592b4744b58db5961db0eb8463ead82f104241ec9e12ce2e38873d301305c5"
+  }
+}
